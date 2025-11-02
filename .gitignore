@@ -1,0 +1,11 @@
+/.env.example
+/ai
+/backend
+/docker-compose.yml
+/docs
+/mockup_backend
+/nginx
+/package-lock.json
+/README.md
+/scripts
+/setup.bat
